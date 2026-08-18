@@ -1,0 +1,2 @@
+# furrysurvival-privacy
+Info
